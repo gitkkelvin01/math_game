@@ -1,0 +1,14 @@
+# Arquivos compilados
+*.exe
+*.out
+*.o
+
+# Arquivos de debug
+*.dSYM/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Configurações locais do VS Code
+.vscode/
